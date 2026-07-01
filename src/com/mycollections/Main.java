@@ -44,8 +44,5 @@ public class Main {
         // Printing mll values to console.
         mll.display();
 
-
-
-
     }
 }
